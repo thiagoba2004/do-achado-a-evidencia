@@ -1,9 +1,10 @@
-# Documentos normativos do Projeto
+# Documentação normativa — Do Achado à Evidência
 
-Somente categorias com documentos efetivamente necessários são mantidas. Atualmente, a categoria **instrucoes** contém as Instruções do Projeto, versão 1.2, anteriormente aprovadas pelo responsável.
+Somente a classe **instruções** está atualmente constituída como categoria normativa necessária.
 
-- `instrucoes/candidata/`: propostas ainda não aprovadas.
-- `instrucoes/vigente/`: versão aprovada em uso.
-- `instrucoes/historico/`: versões anteriores substituídas.
+- [Vigente — v1.2](instrucoes/vigente/INSTRUCOES_DO_ACHADO_A_EVIDENCIA_v1.2.md): versão aprovada, com bloqueio obrigatório de escopo.
+- [Histórico — v1.1](instrucoes/historico/INSTRUCOES_DO_ACHADO_A_EVIDENCIA_v1.1.md): versão anterior, substituída pela v1.2.
+- [Histórico — v1.0](instrucoes/historico/INSTRUCOES_DO_ACHADO_A_EVIDENCIA_v1.0.md): versão inicial, substituída pela v1.1.
+- `instrucoes/candidata/`: reservada a propostas futuras, ainda não aprovadas.
 
-As pastas vazias são representadas por `.gitkeep`, pois o Git não versiona diretórios vazios. O histórico dos commits anteriores permanece consultável no GitHub; os instrumentos exemplificativos criados indevidamente foram removidos da árvore atual.
+A fonte conceitual do Projeto é o [documento fundador](../fundamentos/Do_Achado_a_Evidencia.md), distinto das Instruções. As versões históricas são preservadas integralmente, inclusive diferenças de extensão e escopo. Não há outros instrumentos normativos aprovados no repositório.
