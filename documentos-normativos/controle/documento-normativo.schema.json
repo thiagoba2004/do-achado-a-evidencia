@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro normativo DAE",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "updated_at",
+    "documents"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/document"
+      }
+    }
+  },
+  "$defs": {
+    "document": {
+      "type": "object",
+      "required": [
+        "id",
+        "classe",
+        "titulo",
+        "versao",
+        "status",
+        "data",
+        "caminho",
+        "origem",
+        "aprovacao"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^DAE-[A-Z]+-[0-9]{3}$"
+        },
+        "classe": {
+          "enum": [
+            "cartas",
+            "atos",
+            "politicas",
+            "regulamentos",
+            "diretrizes",
+            "procedimentos",
+            "instrucoes"
+          ]
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "versao": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "status": {
+          "enum": [
+            "MINUTA",
+            "EM_REVISAO",
+            "APROVADO",
+            "VIGENTE",
+            "SUBSTITUIDO",
+            "REVOGADO"
+          ]
+        },
+        "data": {
+          "type": "string",
+          "format": "date"
+        },
+        "caminho": {
+          "type": "string"
+        },
+        "origem": {
+          "type": "string"
+        },
+        "aprovacao": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
