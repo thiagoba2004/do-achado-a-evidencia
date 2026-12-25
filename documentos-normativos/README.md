@@ -1,22 +1,9 @@
-# Sistema documental normativo
+# Documentos normativos do Projeto
 
-**Situação:** implantação proposta; nenhum documento aprovado automaticamente.
+Somente categorias com documentos efetivamente necessários são mantidas. Atualmente, a categoria **instrucoes** contém as Instruções do Projeto, versão 1.2, anteriormente aprovadas pelo responsável.
 
-## Classes
-- `cartas/`: missão e princípios constitutivos.
-- `atos/`: decisões formais de aprovação, revisão e revogação.
-- `politicas/`: regras gerais de integridade e gestão.
-- `regulamentos/`: condições obrigatórias de funcionamento.
-- `diretrizes/`: orientação metodológica.
-- `procedimentos/`: fluxos executáveis.
-- `instrucoes/`: instruções específicas de operação.
-- `controle/`: registro, eventos e esquema de metadados.
+- `instrucoes/candidata/`: propostas ainda não aprovadas.
+- `instrucoes/vigente/`: versão aprovada em uso.
+- `instrucoes/historico/`: versões anteriores substituídas.
 
-## Hierarquia e aprovação
-Carta aprovada > atos de aprovação e regulamentos > políticas > diretrizes > procedimentos > instruções, sem prejuízo da prevalência de regras superiores aplicáveis. Conflitos devem ser registrados e resolvidos pelo responsável. Todos os documentos abaixo estão em **minuta**, sem vigência normativa.
-
-## Convenção
-Identificador `DAE-CLASSE-NNN`, versão semântica, responsável, data ISO 8601, status, origem, revisão, aprovação e referências. Nenhum texto produzido por IA deve ser atribuído ao documento fundador sem correspondência verificável.
-
-## Ciclo
-Propor → revisar conteúdo e evidências → verificar coerência e escopo → aprovar expressamente → registrar ato e evento → publicar versão vigente → revisar ou revogar. Histórico Git não substitui registro decisório.
+As pastas vazias são representadas por `.gitkeep`, pois o Git não versiona diretórios vazios. O histórico dos commits anteriores permanece consultável no GitHub; os instrumentos exemplificativos criados indevidamente foram removidos da árvore atual.
